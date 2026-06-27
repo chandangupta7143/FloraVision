@@ -44,7 +44,7 @@ export default function Reviews() {
 
             {/* Testimonial Text */}
             <p className="text-white/70 text-sm md:text-[14px] leading-relaxed flex-1">
-              "{review.text}"
+              &ldquo;{review.text}&rdquo;
             </p>
 
           </div>

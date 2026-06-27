@@ -26,7 +26,7 @@ export default function Hero() {
               Earth’s Exhale
             </h1>
             <p className="text-white/60 text-base md:text-lg max-w-[540px] leading-relaxed">
-              “Earth's Exhale” celebrates the beauty and vitality of the Earth's natural environment and its essential role in sustaining life.
+              {"“Earth's Exhale” celebrates the beauty and vitality of the Earth's natural environment and its essential role in sustaining life."}
             </p>
           </div>
 
